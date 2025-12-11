@@ -1,0 +1,9 @@
+# Gecici Isletim Sistemi Dosyalari
+*.DS_Store
+Thumbs.db
+
+# PHP/Sunucu Gecici Dosyalari
+/vendor/
+/cache/
+/logs/
+*.log
